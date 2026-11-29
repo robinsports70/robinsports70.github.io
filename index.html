@@ -770,42 +770,42 @@ footer.site .su button{border-radius:999px;border:1.5px solid var(--acc);backgro
   <div class="deco" id="carTrack">
     <article class="dcard">
       <div class="lens"><img src="images/gal-emb-machine.webp" alt="Embroidery" loading="lazy"><small>Embroidery</small></div>
-      <div class="dt"><strong>Embroidery</strong><a href="#studio">Add to My Piece</a></div>
+      <div class="dt"><strong>Embroidery</strong><a href="#studio" data-dec="Embroidery">Add to My Piece</a></div>
       <p class="dd">Logo embroidery stitched on our own machines — clean, raised and built to survive wash after wash, from small chest logos to full crest work.</p>
     </article>
     <article class="dcard">
       <div class="lens"><img src="images/gal-emb-chenille.webp" alt="Chenille Patches" loading="lazy"><small>Chenille Patches</small></div>
-      <div class="dt"><strong>Chenille Patches</strong><a href="#studio">Add to My Piece</a></div>
+      <div class="dt"><strong>Chenille Patches</strong><a href="#studio" data-dec="Chenille patch">Add to My Piece</a></div>
       <p class="dd">The classic varsity finish. Chenille letters and patches are made and applied in-house for jackets, hoodies and team wear.</p>
     </article>
     <article class="dcard">
       <div class="lens"><img src="images/printing.webp" alt="Screen Printing" loading="lazy"><small>Screen Printing</small></div>
-      <div class="dt"><strong>Screen Printing</strong><a href="#studio">Add to My Piece</a></div>
+      <div class="dt"><strong>Screen Printing</strong><a href="#studio" data-dec="Screen print">Add to My Piece</a></div>
       <p class="dd">Bold screen prints that stay sharp — the workhorse for graphic tees, hoodie fronts and large back designs.</p>
     </article>
     <article class="dcard">
       <div class="lens"><img src="images/gal-tee-geo.webp" alt="DTG Printing" loading="lazy"><small>DTG Printing</small></div>
-      <div class="dt"><strong>DTG Printing</strong><a href="#studio">Add to My Piece</a></div>
+      <div class="dt"><strong>DTG Printing</strong><a href="#studio" data-dec="DTG print">Add to My Piece</a></div>
       <p class="dd">Direct-to-garment printing for detailed, full-colour artwork — gradients and photo-style designs with no crack or peel.</p>
     </article>
     <article class="dcard">
       <div class="lens"><img src="images/uniforms.webp" alt="Sublimation" loading="lazy"><small>Sublimation</small></div>
-      <div class="dt"><strong>Sublimation</strong><a href="#studio">Add to My Piece</a></div>
+      <div class="dt"><strong>Sublimation</strong><a href="#studio" data-dec="Sublimation">Add to My Piece</a></div>
       <p class="dd">All-over sublimation for team kits: colours, names, numbers and sponsors printed into the fabric itself, so nothing fades or peels.</p>
     </article>
     <article class="dcard">
       <div class="lens"><img src="images/tshirt.webp" alt="Foil Print" loading="lazy"><small>Foil Print</small></div>
-      <div class="dt"><strong>Foil Print</strong><a href="#studio">Add to My Piece</a></div>
+      <div class="dt"><strong>Foil Print</strong><a href="#studio" data-dec="Foil print">Add to My Piece</a></div>
       <p class="dd">Metallic foil print for statement drops — a shine that turns a plain tee or hoodie into the piece everyone notices.</p>
     </article>
     <article class="dcard">
       <div class="lens"><img src="images/gal-hoodie-chenille.webp" alt="Appliqué" loading="lazy"><small>Appliqué</small></div>
-      <div class="dt"><strong>Appliqué</strong><a href="#studio">Add to My Piece</a></div>
+      <div class="dt"><strong>Appliqué</strong><a href="#studio" data-dec="Appliqué">Add to My Piece</a></div>
       <p class="dd">Layered appliqué letters and patches, stitched down for the layered, textured look brands build collections around.</p>
     </article>
     <article class="dcard">
       <div class="lens"><img src="images/embroidery.webp" alt="Private Label" loading="lazy"><small>Private Label</small></div>
-      <div class="dt"><strong>Private Label</strong><a href="#studio">Add to My Piece</a></div>
+      <div class="dt"><strong>Private Label</strong><a href="#studio" data-dec="Private Label">Add to My Piece</a></div>
       <p class="dd">Your woven labels, hang tags and packaging on every piece — the finished product carries your brand, and only your brand.</p>
     </article>
   </div>
@@ -1118,7 +1118,7 @@ footer.site .su button{border-radius:999px;border:1.5px solid var(--acc);backgro
   if(su) su.addEventListener('submit',function(e){
     e.preventDefault();
     var em=document.getElementById('suMail').value.trim();
-    window.location.href='mailto:robinsports70@gmail.com?subject='+encodeURIComponent('Newsletter sign up')+'&body='+encodeURIComponent('Please add me to the Robin Sports mailing list: '+em);
+    window.open('https://wa.me/923043134792?text='+encodeURIComponent('Newsletter sign up - please add me to the Robin Sports mailing list: '+em),'_blank');
   });
 })();
 </script>
