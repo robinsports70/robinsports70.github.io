@@ -1124,5 +1124,5 @@ footer.site .su button{border-radius:999px;border:1.5px solid var(--acc);backgro
 </script>
 
 
-</body>
+<script> /* decoration carousel: Add to My Piece pre-selects in the studio */ (function(){   document.querySelectorAll('.dcard a[data-dec]').forEach(function(a){     a.addEventListener('click',function(){       var dec=a.getAttribute('data-dec');       if(dec==='Private Label'){         document.querySelectorAll('#q-trims input').forEach(function(c){           if(['Woven neck label','Hang tags','Branded packaging'].indexOf(c.value)>-1 && !c.checked){ c.checked=true; c.dispatchEvent(new Event('change',{bubbles:true})); }         });         return;       }       var spot=document.querySelector('#q-spots .spot'); if(!spot) return;       var cb=spot.querySelector('.spot-on'), sel=spot.querySelector('.spot-dec');       if(!cb.checked){ cb.checked=true; cb.dispatchEvent(new Event('change',{bubbles:true})); }       sel.disabled=false; sel.value=dec; sel.dispatchEvent(new Event('change',{bubbles:true}));     });   }); })(); </script> </body>
 </html>
