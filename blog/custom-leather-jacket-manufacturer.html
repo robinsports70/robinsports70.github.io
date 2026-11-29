@@ -121,6 +121,7 @@ footer .bottom { border-top:1px solid #222; text-align:center; padding:18px; mar
 <section><div class="wrap">
 <p class="grey" style="margin-bottom:16px;">As a <strong>custom leather jacket manufacturer</strong>, Robin Sports helps clothing brands turn a strong idea into a jacket customers want to keep for years. A leather jacket is more than outerwear. It carries the attitude of a brand, the quality of its materials, and the care behind every stitch. When the fit, leather, and details are right, one jacket can define a whole collection.</p>
 <p class="grey" style="margin-bottom:16px;">See more of our work on the <a href="../index.html">Robin Sports website</a> and follow us on Instagram at <a href="https://www.instagram.com/robinsports70">@robinsports70</a>.</p>
+<p class="grey" style="margin-bottom:16px;">See more of our work on the <a href="../index.html">Robin Sports website</a> and follow us on Instagram at <a href="https://www.instagram.com/robinsports70">@robinsports70</a>. You can also browse the full range on our <a href="../products.html">Products page</a>, and read our new guide on <a href="how-to-find-a-custom-leather-jacket-manufacturer.html">how to find a custom leather jacket manufacturer</a> for your brand.</p>
 <h2 style="margin:30px 0 10px;">Why Leather Jackets Work for a Brand</h2>
 <p class="grey" style="margin-bottom:16px;">Leather jackets age well, photograph beautifully, and suit many customers. They work across seasons, styles, and collections, from streetwear to premium fashion. A well-made jacket also builds trust. Customers can feel the weight, the lining, and the finish, and that feeling shapes how they see the brand behind it.</p>
 <h2 style="margin:30px 0 10px;">Styles You Can Create</h2>
@@ -169,9 +170,25 @@ footer .bottom { border-top:1px solid #222; text-align:center; padding:18px; mar
     </div>
   </div>
   <div class="bottom">© 2026 Robin Sports — Custom Clothing Manufacturer. All rights reserved.</div>
+<div class="pref-source" style="margin-top:14px"><div google-add-preferred-source-btn data-theme="dark"></div></div>
 </footer>
 <script>
 (function(){var els=document.querySelectorAll('section,.pcard,.scard,.info-cards>div,.page-banner,.gal figure,.cat-media,.cat-txt');if(!('IntersectionObserver' in window)||!els.length)return;var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.08});els.forEach(function(el){el.classList.add('rv');io.observe(el);});})();
 </script>
+<script>
+/* GA4 lead tracking (added 2026-11-29): WhatsApp / email clicks fire a generate_lead event */
+document.addEventListener('click', function (e) {
+  var t = e.target;
+  var a = t && t.closest ? t.closest('a[href]') : null;
+  if (!a || typeof gtag !== 'function') return;
+  var h = a.getAttribute('href') || '';
+  if (h.indexOf('wa.me/') > -1 || h.indexOf('api.whatsapp.com') > -1) {
+    gtag('event', 'generate_lead', { method: 'whatsapp', page_path: location.pathname });
+  } else if (h.indexOf('mailto:') === 0) {
+    gtag('event', 'generate_lead', { method: 'email', page_path: location.pathname });
+  }
+});
+</script>
+<script async src="https://news.google.com/swg/js/v1/publisher.js"></script>
 </body>
 </html>
