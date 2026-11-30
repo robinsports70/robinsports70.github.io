@@ -391,7 +391,7 @@ footer.site .su button{border-radius:999px;border:1.5px solid var(--acc);backgro
       <a href="leavers-hoodies.html">Leavers Hoodies</a>
       <a href="t-shirts.html">T-Shirts</a>
       <a href="soccer-uniforms.html">Soccer Uniforms</a>
-      <a href="baseball-uniforms.html">Baseball Uniforms</a>
+      <a href="baseball-uniforms.html">Baseball Uniforms</a><a href="cheer-uniforms.html">Cheer Uniforms</a>
       <a href="blog.html">Blog</a>
       <a href="contact.html">Contact Us</a>
     </nav>
@@ -968,6 +968,7 @@ footer.site .su button{border-radius:999px;border:1.5px solid var(--acc);backgro
       <span><a href="https://www.instagram.com/robinsports70" target="_blank" rel="noopener" style="display:inline;margin:0">Instagram</a> · <a href="blog.html" style="display:inline;margin:0">Blog</a> · <a href="#top" style="display:inline;margin:0">Back to top</a></span>
     </div>
   </div>
+<div class="pref-source" style="margin-top:14px"><div google-add-preferred-source-btn data-theme="dark"></div></div>
 </footer>
 
 <div class="dock">
@@ -1124,5 +1125,41 @@ footer.site .su button{border-radius:999px;border:1.5px solid var(--acc);backgro
 </script>
 
 
-<script> /* decoration carousel: Add to My Piece pre-selects in the studio */ (function(){   document.querySelectorAll('.dcard a[data-dec]').forEach(function(a){     a.addEventListener('click',function(){       var dec=a.getAttribute('data-dec');       if(dec==='Private Label'){         document.querySelectorAll('#q-trims input').forEach(function(c){           if(['Woven neck label','Hang tags','Branded packaging'].indexOf(c.value)>-1 && !c.checked){ c.checked=true; c.dispatchEvent(new Event('change',{bubbles:true})); }         });         return;       }       var spot=document.querySelector('#q-spots .spot'); if(!spot) return;       var cb=spot.querySelector('.spot-on'), sel=spot.querySelector('.spot-dec');       if(!cb.checked){ cb.checked=true; cb.dispatchEvent(new Event('change',{bubbles:true})); }       sel.disabled=false; sel.value=dec; sel.dispatchEvent(new Event('change',{bubbles:true}));     });   }); })(); </script> </body>
+<script>
+/* GA4 lead tracking (added 2026-11-29): WhatsApp / email clicks fire a generate_lead event */
+document.addEventListener('click', function (e) {
+  var t = e.target;
+  var a = t && t.closest ? t.closest('a[href]') : null;
+  if (!a || typeof gtag !== 'function') return;
+  var h = a.getAttribute('href') || '';
+  if (h.indexOf('wa.me/') > -1 || h.indexOf('api.whatsapp.com') > -1) {
+    gtag('event', 'generate_lead', { method: 'whatsapp', page_path: location.pathname });
+  } else if (h.indexOf('mailto:') === 0) {
+    gtag('event', 'generate_lead', { method: 'email', page_path: location.pathname });
+  }
+});
+</script>
+<script async src="https://news.google.com/swg/js/v1/publisher.js"></script>
+
+<script>
+/* decoration carousel: Add to My Piece pre-selects in the studio */
+(function(){
+  document.querySelectorAll('.dcard a[data-dec]').forEach(function(a){
+    a.addEventListener('click',function(){
+      var dec=a.getAttribute('data-dec');
+      if(dec==='Private Label'){
+        document.querySelectorAll('#q-trims input').forEach(function(c){
+          if(['Woven neck label','Hang tags','Branded packaging'].indexOf(c.value)>-1 && !c.checked){ c.checked=true; c.dispatchEvent(new Event('change',{bubbles:true})); }
+        });
+        return;
+      }
+      var spot=document.querySelector('#q-spots .spot'); if(!spot) return;
+      var cb=spot.querySelector('.spot-on'), sel=spot.querySelector('.spot-dec');
+      if(!cb.checked){ cb.checked=true; cb.dispatchEvent(new Event('change',{bubbles:true})); }
+      sel.disabled=false; sel.value=dec; sel.dispatchEvent(new Event('change',{bubbles:true}));
+    });
+  });
+})();
+</script>
+</body>
 </html>
