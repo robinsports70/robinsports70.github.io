@@ -163,9 +163,25 @@ footer .bottom { border-top:1px solid #222; text-align:center; padding:18px; mar
     </div>
   </div>
   <div class="bottom">© 2026 Robin Sports — Custom Clothing Manufacturer. All rights reserved.</div>
+<div class="pref-source" style="margin-top:14px"><div google-add-preferred-source-btn data-theme="dark"></div></div>
 </footer>
 <script>
 (function(){var els=document.querySelectorAll('section,.pcard,.scard,.info-cards>div,.page-banner,.gal figure,.cat-media,.cat-txt');if(!('IntersectionObserver' in window)||!els.length)return;var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}})},{threshold:.08});els.forEach(function(el){el.classList.add('rv');io.observe(el);});})();
 </script>
+<script>
+/* GA4 lead tracking (added 2026-11-29): WhatsApp / email clicks fire a generate_lead event */
+document.addEventListener('click', function (e) {
+  var t = e.target;
+  var a = t && t.closest ? t.closest('a[href]') : null;
+  if (!a || typeof gtag !== 'function') return;
+  var h = a.getAttribute('href') || '';
+  if (h.indexOf('wa.me/') > -1 || h.indexOf('api.whatsapp.com') > -1) {
+    gtag('event', 'generate_lead', { method: 'whatsapp', page_path: location.pathname });
+  } else if (h.indexOf('mailto:') === 0) {
+    gtag('event', 'generate_lead', { method: 'email', page_path: location.pathname });
+  }
+});
+</script>
+<script async src="https://news.google.com/swg/js/v1/publisher.js"></script>
 </body>
 </html>
