@@ -525,24 +525,20 @@ body.content section .btn:hover{background:var(--acc);border-color:var(--acc);co
 <div class="rsq" id="quote-form">
   <h2>Get a Quote</h2>
   <p class="rsq-sub">Tell us what you want made and we will come back with a quote for your brand, club or school. Orders start from just 5–10 pieces per style.</p>
-  <form action="https://formsubmit.co/481e17320e1203e38ec244dd4759df31" method="POST">
-    <input type="hidden" name="_subject" value="New quote request — robinsports70.github.io">
-    <input type="hidden" name="_template" value="table">
-    <input type="hidden" name="_next" value="https://robinsports70.github.io/thanks.html">
-    <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+  <form action="https://docs.google.com/forms/d/e/1FAIpQLSexlm_8Mq7dGuxc0kvBcXm-bKIJhrDNPH9AE7SeDaiglfa-5Q/formResponse" method="POST" target="rs-gform-frame" onsubmit="setTimeout(function(){window.location='https://robinsports70.github.io/thanks.html'},600)"><input type="hidden" name="entry.1972180082" value="Quote request">
     <div class="rsq-row">
-      <div><label for="rsq-name">Your name *</label><input id="rsq-name" type="text" name="name" required></div>
-      <div><label for="rsq-email">Email *</label><input id="rsq-email" type="email" name="email" required></div>
+      <div><label for="rsq-name">Your name *</label><input id="rsq-name" type="text" name="entry.1355523093" required></div>
+      <div><label for="rsq-email">Email *</label><input id="rsq-email" type="email" name="entry.254483112" required></div>
     </div>
     <div class="rsq-row">
-      <div><label for="rsq-wa">WhatsApp (optional)</label><input id="rsq-wa" type="text" name="whatsapp"></div>
-      <div><label for="rsq-brand">Brand / Company</label><input id="rsq-brand" type="text" name="brand"></div>
+      <div><label for="rsq-wa">WhatsApp (optional)</label><input id="rsq-wa" type="text" name="entry.567188422"></div>
+      <div><label for="rsq-brand">Brand / Company</label><input id="rsq-brand" type="text" name="entry.116303819"></div>
     </div>
     <div class="rsq-row">
-      <div><label for="rsq-what">What do you want made?</label><input id="rsq-what" type="text" name="product" placeholder="e.g. Hoodies with embroidery"></div>
-      <div><label for="rsq-qty">Quantity</label><input id="rsq-qty" type="text" name="quantity" placeholder="e.g. 100 pieces"></div>
+      <div><label for="rsq-what">What do you want made?</label><input id="rsq-what" type="text" name="entry.1149513808" placeholder="e.g. Hoodies with embroidery"></div>
+      <div><label for="rsq-qty">Quantity</label><input id="rsq-qty" type="text" name="entry.440920078" placeholder="e.g. 100 pieces"></div>
     </div>
-    <div><label for="rsq-msg">Message</label><textarea id="rsq-msg" name="message" rows="4"></textarea></div>
+    <div><label for="rsq-msg">Message</label><textarea id="rsq-msg" name="entry.312751648" rows="4"></textarea></div>
     <button type="submit">Send Quote Request</button>
     <p class="rsq-note">We reply within one business day.</p>
   </form>
@@ -613,5 +609,6 @@ document.addEventListener('click', function (e) {
 });
 </script>
 <script async src="https://news.google.com/swg/js/v1/publisher.js"></script>
+<iframe name="rs-gform-frame" style="display:none" title="form target"></iframe>
 </body>
 </html>
