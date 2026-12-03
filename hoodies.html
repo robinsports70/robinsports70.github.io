@@ -436,11 +436,18 @@ body.content section .btn:hover{background:var(--acc);border-color:var(--acc);co
 .burger{display:none;width:44px;height:44px;border:1.5px solid var(--ink);border-radius:12px;background:transparent;cursor:pointer;align-items:center;justify-content:center;padding:0}
 .burger svg{width:22px;height:22px;stroke:var(--ink)}
 @media (max-width:749px){
-.burger{display:inline-flex;order:2;margin-left:auto}
-.hdr .hq{order:3;margin-left:0}
+.burger{display:inline-flex;order:3;margin-left:0;width:40px;height:40px}
+.hdr .wrap{gap:10px}
+.hdr .brand img{width:40px;height:40px}
+.hdr .brand .nm{font-size:19px}
+.hdr .hq{order:2;margin-left:auto;padding:11px 15px;font-size:11px}
 .hdr nav{order:4;display:none;width:100%;margin-left:0;flex-direction:column;gap:2px;padding-top:8px}
 .hdr nav.open{display:flex}
 .hdr nav a{padding:12px 14px;border-radius:12px;font-size:13px}
+}
+@media (max-width:374px){
+.burger{order:2;margin-left:auto}
+.hdr .hq{order:3;flex-basis:100%;justify-content:center;margin-left:0}
 }
 </style>
 <!-- Google tag (gtag.js) -->
