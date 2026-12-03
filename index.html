@@ -364,6 +364,17 @@ footer.site .su button{border-radius:999px;border:1.5px solid var(--acc);backgro
 .hdr .brand{order:1}
 .hdr .hq{order:2;margin-left:auto}
 .hdr nav{order:3;width:100%;margin-left:0;justify-content:flex-start}
+
+/* hamburger menu (mobile only) */
+.burger{display:none;width:44px;height:44px;border:1.5px solid var(--ink);border-radius:12px;background:transparent;cursor:pointer;align-items:center;justify-content:center;padding:0}
+.burger svg{width:22px;height:22px;stroke:var(--ink)}
+@media (max-width:749px){
+.burger{display:inline-flex;order:2;margin-left:auto}
+.hdr .hq{order:3;margin-left:0}
+.hdr nav{order:4;display:none;width:100%;margin-left:0;flex-direction:column;gap:2px;padding-top:8px}
+.hdr nav.open{display:flex}
+.hdr nav a{padding:12px 14px;border-radius:12px;font-size:13px}
+}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Organization","name":"Robin Sports","description":"Custom clothing manufacturer for small brands, clubs and schools.","url":"https://robinsports70.github.io/","logo":"https://robinsports70.github.io/images/logo.png","sameAs":["https://www.instagram.com/robinsports70","https://www.youtube.com/@RobinSports-w5n","https://robinsports70.blogspot.com","https://www.pinterest.com/robinsports70/"]}
@@ -382,6 +393,7 @@ footer.site .su button{border-radius:999px;border:1.5px solid var(--acc);backgro
 <header class="hdr">
   <div class="wrap">
     <a class="brand" href="index.html"><img src="images/logo.png" alt="Robin Sports logo" width="880" height="880"><span class="nm">Robin <span>Sports</span></span></a>
+        <button class="burger" type="button" aria-label="Open menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     <nav>
       <a href="index.html" class="on">Home</a>
       <a href="about.html">About Us</a>
@@ -1221,5 +1233,6 @@ document.addEventListener('click', function (e) {
 })();
 </script>
 <iframe name="rs-gform-frame" style="display:none" title="form target"></iframe>
+<script>document.querySelector('.burger').addEventListener('click',function(){var n=document.querySelector('.hdr nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o);this.setAttribute('aria-label',o?'Close menu':'Open menu');});</script>
 </body>
 </html>
