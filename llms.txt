@@ -2,7 +2,7 @@
 
 Robin Sports is a custom clothing manufacturer for small brands, clubs and schools.
 We make hoodies, jackets, t-shirts, polo shirts, varsity jackets, leather jackets,
-tracksuits and team uniforms with embroidery, screen printing, sublimation, DTG,
+tracksuits, team uniforms, workwear, dance teamwear, fitnesswear and bags with embroidery, screen printing, sublimation, DTG,
 foil print, chenille patches and private label.
 
 ## Product pages
@@ -19,6 +19,12 @@ foil print, chenille patches and private label.
 - [Caps & Headwear](https://robinsportsclothing.com/caps.html)
 - [Leather Jackets](https://robinsportsclothing.com/leather-jackets.html)
 - [Martial Arts Uniforms](https://robinsportsclothing.com/martial-arts-uniforms.html)
+- [Workwear & Staff Uniforms](https://robinsportsclothing.com/workwear.html)
+- [Dance Teamwear](https://robinsportsclothing.com/dance-teamwear.html)
+- [Fitnesswear & Gymwear](https://robinsportsclothing.com/fitnesswear.html)
+- [Motowear](https://robinsportsclothing.com/motowear.html)
+- [Bags & Accessories](https://robinsportsclothing.com/bags-accessories.html)
+- [Pricing](https://robinsportsclothing.com/pricing.html)
 - [All Products](https://robinsportsclothing.com/products.html)
 - [Services](https://robinsportsclothing.com/services.html)
 - [For USA Buyers](https://robinsportsclothing.com/usa.html)
