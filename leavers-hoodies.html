@@ -549,7 +549,7 @@ body.content section .btn:hover{background:var(--acc);border-color:var(--acc);co
 .rsq-sub{color:#a6a193;max-width:62ch}
 .rsq form{display:grid;gap:12px;margin-top:16px}
 .rsq label{font:600 11px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:#a6a193;display:block;margin-bottom:6px}
-.rsq input,.rsq textarea{width:100%;background:#1f1e1b;border:1px solid #34322c;color:#f3efe4;border-radius:10px;padding:12px 13px;font:15px var(--body);box-sizing:border-box}
+.rsq input,.rsq textarea,.rsq select{width:100%;background:#1f1e1b;border:1px solid #34322c;color:#f3efe4;border-radius:10px;padding:12px 13px;font:15px var(--body);box-sizing:border-box}
 .rsq-row{display:grid;gap:12px}
 @media(min-width:640px){.rsq-row{grid-template-columns:1fr 1fr}}
 .rsq button{background:#f39c2c;color:#121211;border:0;border-radius:999px;padding:13px 26px;font:700 13px var(--body);letter-spacing:.06em;text-transform:uppercase;cursor:pointer;justify-self:start}
@@ -568,18 +568,18 @@ body.content section .btn:hover{background:var(--acc);border-color:var(--acc);co
   <p class="rsq-sub">Tell us what you want made and we will come back with a quote for your brand, club or school. Orders start from just 5–10 pieces per style.</p>
   <form action="https://docs.google.com/forms/d/e/1FAIpQLSexlm_8Mq7dGuxc0kvBcXm-bKIJhrDNPH9AE7SeDaiglfa-5Q/formResponse" method="POST" target="rs-gform-frame" onsubmit="setTimeout(function(){window.location='https://robinsportsclothing.com/thanks.html'},600)"><input type="hidden" name="entry.1972180082" value="Quote request">
     <div class="rsq-row">
+      <div><label for="rsq-what">What do you want made? *</label><select id="rsq-what" name="entry.1149513808" required><option value="">Choose one</option><option>Hoodies</option><option>T-shirts</option><option>Polo shirts</option><option>Varsity jackets</option><option>Tracksuits</option><option>Team uniforms</option><option>Caps</option><option>Other (please write it in the Message box)</option></select></div>
+      <div><label for="rsq-qty">How many pieces? *</label><select id="rsq-qty" name="entry.440920078" required><option value="">Choose one</option><option>5-10</option><option>11-50</option><option>51-100</option><option>101-500</option><option>More than 500</option><option>Not sure yet</option></select></div>
+    </div>
+    <div class="rsq-row">
       <div><label for="rsq-name">Your name *</label><input id="rsq-name" type="text" name="entry.1355523093" required></div>
       <div><label for="rsq-email">Email *</label><input id="rsq-email" type="email" name="entry.254483112" required></div>
     </div>
     <div class="rsq-row">
-      <div><label for="rsq-wa">WhatsApp (optional)</label><input id="rsq-wa" type="text" name="entry.567188422"></div>
-      <div><label for="rsq-brand">Brand / Company</label><input id="rsq-brand" type="text" name="entry.116303819"></div>
+      <div><label for="rsq-wa">WhatsApp number with country code (optional)</label><input id="rsq-wa" type="text" name="entry.567188422" placeholder="e.g. +1 555 000 1234"></div>
+      <div><label for="rsq-brand">Brand, club or school (optional)</label><input id="rsq-brand" type="text" name="entry.116303819"></div>
     </div>
-    <div class="rsq-row">
-      <div><label for="rsq-what">What do you want made?</label><input id="rsq-what" type="text" name="entry.1149513808" placeholder="e.g. Hoodies with embroidery"></div>
-      <div><label for="rsq-qty">Quantity</label><input id="rsq-qty" type="text" name="entry.440920078" placeholder="e.g. 100 pieces"></div>
-    </div>
-    <div><label for="rsq-msg">Message</label><textarea id="rsq-msg" name="entry.312751648" rows="4"></textarea></div>
+    <div><label for="rsq-msg">Message (optional)</label><textarea id="rsq-msg" name="entry.312751648" rows="4" placeholder="Fabric, colours, logo/decoration, deadline - anything that helps us quote."></textarea></div>
     <button type="submit">Send Quote Request</button>
     <p class="rsq-note">We reply within one business day.</p>
   </form>
