@@ -12,7 +12,10 @@
 <meta property="og:url" content="https://robinsportsclothing.com/">
 <meta property="og:image" content="https://robinsportsclothing.com/images/logo.png">
 <meta name="description" content="Custom clothing manufacturer for small brands, clubs & schools. Hoodies, varsity jackets, team uniforms & private label — orders from 5–10 pcs per style. Get a quote.">
+<link rel="dns-prefetch" href="https://www.clarity.ms">
+<link rel="dns-prefetch" href="https://www.googletagmanager.com">
 <link rel="preload" href="fonts/Anton-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="images/hero-varsity-blue-800.webp" imagesrcset="images/hero-varsity-blue-800.webp 800w, images/hero-varsity-blue.webp 1600w" imagesizes="100vw" fetchpriority="high">
 <link rel="stylesheet" href="fonts.css">
 <style>
 /* Robin Sports — design system mirrored on the reference composition:
@@ -436,7 +439,7 @@ footer.site .su button{border-radius:999px;border:1.5px solid var(--acc);backgro
 <div class="salebar" style="background:#f39c2c;color:#121211;text-align:center;padding:10px 14px;font:700 13.5px/1.5 'Archivo','Helvetica Neue',Arial,sans-serif;letter-spacing:.03em;position:relative;z-index:60">Christmas &amp; New Year Offer — 15% off your first bulk order. Order by 1 January — last day. <a href="christmas-new-year-offer.html" style="color:#121211;text-decoration:underline;text-underline-offset:3px">See the offer</a></div>
 <header class="hdr">
   <div class="wrap">
-    <a class="brand" href="index.html"><img src="images/logo.png" alt="Robin Sports logo" width="880" height="880"><span class="nm">Robin <span>Sports</span></span></a>
+    <a class="brand" href="index.html"><img src="images/logo-176.webp" alt="Robin Sports logo" width="176" height="176"><span class="nm">Robin <span>Sports</span></span></a>
         <button class="burger" type="button" aria-label="Open menu" aria-expanded="false"><svg viewBox="0 0 24 24" fill="none" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
     <nav>
       <a href="index.html" class="on">Home</a>
@@ -472,7 +475,7 @@ footer.site .su button{border-radius:999px;border:1.5px solid var(--acc);backgro
 </header>
 
 <section class="hero">
-  <div class="hero-bg"><img src="images/hero-varsity-blue.webp" alt="Custom varsity jacket with chenille patch, made for your brand" fetchpriority="high" width="1600" height="800"><video src="images/hero-loop.mp4" poster="images/hero-varsity-blue.webp" autoplay muted loop playsinline preload="metadata" aria-hidden="true" tabindex="-1"></video></div>
+  <div class="hero-bg"><img src="images/hero-varsity-blue.webp" srcset="images/hero-varsity-blue-800.webp 800w, images/hero-varsity-blue.webp 1600w" sizes="100vw" alt="Custom varsity jacket with chenille patch, made for your brand" fetchpriority="high" width="1600" height="800"><video data-src="images/hero-loop.mp4" poster="images/hero-varsity-blue.webp" muted loop playsinline preload="none" aria-hidden="true" tabindex="-1"></video></div>
   <div class="wrap">
     <div class="hero-copy">
       <p class="kicker">Custom clothing manufacturer · <b>Worldwide shipping</b></p>
@@ -1179,7 +1182,7 @@ footer.site .su button{border-radius:999px;border:1.5px solid var(--acc);backgro
   <div class="wrap">
     <div class="cols">
       <div>
-        <div class="brand"><img src="images/logo.png" alt="Robin Sports logo" width="880" height="880"><b>Robin Sports</b></div>
+        <div class="brand"><img src="images/logo-176.webp" alt="Robin Sports logo" width="176" height="176"><b>Robin Sports</b></div>
         <p>Custom clothing manufacturer for small brands, clubs and schools. Hoodies, jackets, t-shirts and team uniforms with your branding.</p>
       </div>
       <div>
@@ -1409,5 +1412,11 @@ document.addEventListener('click', function (e) {
 </script>
 <iframe name="rs-gform-frame" style="display:none" title="form target"></iframe>
 <script>document.querySelector('.burger').addEventListener('click',function(){var n=document.querySelector('.hdr nav');var o=n.classList.toggle('open');this.setAttribute('aria-expanded',o);this.setAttribute('aria-label',o?'Close menu':'Open menu');});</script>
+<script>
+(function(){var v=document.querySelector('.hero-bg video[data-src]');if(!v)return;
+function go(){if(v.src)return;v.src=v.getAttribute('data-src');var p=v.play();if(p&&p.catch)p.catch(function(){});}
+function arm(){if('requestIdleCallback' in window)requestIdleCallback(go,{timeout:2500});else setTimeout(go,1200);}
+if(document.readyState==='complete')arm();else window.addEventListener('load',arm);})();
+</script>
 </body>
 </html>
